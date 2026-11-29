@@ -32,6 +32,18 @@
   url: https://www.sciencedirect.com/journal/simulation-modelling-practice-and-theory
   color: "#3a5a40"
 
+"JFI":
+  url: https://www.sciencedirect.com/journal/journal-of-the-franklin-institute
+  color: "#1d3557"
+
+"BCRA":
+  url: https://www.sciencedirect.com/journal/blockchain-research-and-applications
+  color: "#457b9d"
+
+"BlockNetSys":
+  url: https://dl.acm.org/doi/proceedings/10.1145/3769698
+  color: "#6d597a"
+
 "arXiv":
   url: https://arxiv.org/
   color: "#b31b1b"
